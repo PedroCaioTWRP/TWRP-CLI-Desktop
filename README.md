@@ -53,3 +53,14 @@ Team Win Recovery Project recovery.
 
 USB identification depends on operating-system permissions and available
 drivers. ADB information requires USB debugging authorization.
+
+## Android / Termux
+
+Install Git and clone the project:
+
+```bash
+pkg update -y
+pkg install git -y
+git clone https://github.com/PedroCaioTWRP/TWRP-CLI-Desktop.git
+cd TWRP-CLI-Desktop
+bash installers/termux.sh
